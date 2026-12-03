@@ -1,0 +1,9 @@
+{
+  "description": "make.fun entry: Sell a Comb to a Bald Man in One Line — one sales line selling a saddle to a centaur.",
+  "license": "MIT",
+  "main": "main.ts",
+  "name": "nexro-sell-a-comb",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0"
+}
